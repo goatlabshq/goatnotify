@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/karakosystems/goatnotify/compare/v0.3.1...v0.3.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* point project links to karakosystems ([#24](https://github.com/karakosystems/goatnotify/issues/24)) ([41dd08d](https://github.com/karakosystems/goatnotify/commit/41dd08d58292477fdc75f90de72e179efad3c9c8))
+
 ## [0.3.1](https://github.com/goatlabshq/goatnotify/compare/v0.3.0...v0.3.1) (2026-12-16)
 
 
