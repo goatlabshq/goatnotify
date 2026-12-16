@@ -74,7 +74,7 @@ Add a `DatabaseMessage` or a `WebhookMessage` to `messages()` and register `Data
 
 ## Documentation
 
-<https://goatlabshq.github.io/goatnotify/>
+<https://karakosystems.github.io/goatnotify/>
 
 ## Packages
 
