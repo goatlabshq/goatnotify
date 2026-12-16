@@ -7,4 +7,4 @@ idempotent: a message already sent is never sent again.
 pip install goatnotify-dramatiq
 ```
 
-Documentation: <https://goatlabshq.github.io/goatnotify/queues/#dramatiq>
+Documentation: <https://karakosystems.github.io/goatnotify/queues/#dramatiq>

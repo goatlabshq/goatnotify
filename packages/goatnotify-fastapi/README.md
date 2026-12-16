@@ -6,4 +6,4 @@ FastAPI integration for GoatNotify.
 pip install goatnotify-fastapi
 ```
 
-Documentation: <https://goatlabshq.github.io/goatnotify/>
+Documentation: <https://karakosystems.github.io/goatnotify/>

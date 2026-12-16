@@ -7,4 +7,4 @@ message already sent is never sent again.
 pip install goatnotify-rq
 ```
 
-Documentation: <https://goatlabshq.github.io/goatnotify/queues/#rq>
+Documentation: <https://karakosystems.github.io/goatnotify/queues/#rq>
