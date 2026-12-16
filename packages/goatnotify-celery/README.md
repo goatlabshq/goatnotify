@@ -7,4 +7,4 @@ idempotent: a message already sent is never sent again.
 pip install goatnotify-celery
 ```
 
-Documentation: <https://goatlabshq.github.io/goatnotify/queues/#celery>
+Documentation: <https://karakosystems.github.io/goatnotify/queues/#celery>

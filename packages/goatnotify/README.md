@@ -6,4 +6,4 @@ A modern, type-safe, framework-agnostic notification system for Python.
 pip install goatnotify
 ```
 
-Documentation: <https://goatlabshq.github.io/goatnotify/>
+Documentation: <https://karakosystems.github.io/goatnotify/>

@@ -6,4 +6,4 @@ Jinja2 template renderer for GoatNotify.
 pip install goatnotify-jinja
 ```
 
-Documentation: <https://goatlabshq.github.io/goatnotify/>
+Documentation: <https://karakosystems.github.io/goatnotify/>

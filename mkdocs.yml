@@ -1,8 +1,8 @@
 site_name: GoatNotify
 site_description: A modern, type-safe, framework-agnostic notification system for Python.
-repo_url: https://github.com/goatlabshq/goatnotify
-site_url: https://goatlabshq.github.io/goatnotify/
-repo_name: goatlabshq/goatnotify
+repo_url: https://github.com/karakosystems/goatnotify
+site_url: https://karakosystems.github.io/goatnotify/
+repo_name: karakosystems/goatnotify
 edit_uri: edit/main/docs/
 strict: true
 
