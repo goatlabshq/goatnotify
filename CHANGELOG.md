@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/goatlabshq/goatnotify/compare/v0.3.0...v0.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **celery:** honour task_always_eager when enqueueing ([#16](https://github.com/goatlabshq/goatnotify/issues/16)) ([0d42ee1](https://github.com/goatlabshq/goatnotify/commit/0d42ee11c437ea56d296ecf4517cdcdb26a10896))
+
 ## [0.3.0](https://github.com/goatlabshq/goatnotify/compare/v0.2.0...v0.3.0) (2026-11-25)
 
 

@@ -519,7 +519,7 @@ wheels = [
 
 [[package]]
 name = "goatnotify"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify" }
 dependencies = [
     { name = "goatnotify-core" },
@@ -559,7 +559,7 @@ provides-extras = ["jinja", "django", "fastapi", "celery", "dramatiq", "rq"]
 
 [[package]]
 name = "goatnotify-celery"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-celery" }
 dependencies = [
     { name = "celery" },
@@ -578,12 +578,12 @@ requires-dist = [
 
 [[package]]
 name = "goatnotify-core"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-core" }
 
 [[package]]
 name = "goatnotify-django"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-django" }
 dependencies = [
     { name = "asgiref" },
@@ -600,7 +600,7 @@ requires-dist = [
 
 [[package]]
 name = "goatnotify-dramatiq"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-dramatiq" }
 dependencies = [
     { name = "django" },
@@ -619,7 +619,7 @@ requires-dist = [
 
 [[package]]
 name = "goatnotify-fastapi"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-fastapi" }
 dependencies = [
     { name = "fastapi" },
@@ -634,7 +634,7 @@ requires-dist = [
 
 [[package]]
 name = "goatnotify-jinja"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-jinja" }
 dependencies = [
     { name = "goatnotify-core" },
@@ -649,7 +649,7 @@ requires-dist = [
 
 [[package]]
 name = "goatnotify-rq"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "packages/goatnotify-rq" }
 dependencies = [
     { name = "goatnotify-core" },
@@ -668,7 +668,7 @@ requires-dist = [
 
 [[package]]
 name = "goatnotify-workspace"
-version = "0.3.0"
+version = "0.3.1"
 source = { virtual = "." }
 
 [package.dev-dependencies]
