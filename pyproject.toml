@@ -1,6 +1,6 @@
 [project]
 name = "goatnotify-workspace"
-version = "0.3.2"
+version = "0.3.3"
 description = "Development workspace for the GoatNotify packages."
 readme = "README.md"
 license = "MIT"

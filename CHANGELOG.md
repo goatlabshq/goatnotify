@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/karakosystems/goatnotify/compare/v0.3.2...v0.3.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **celery:** stop loading models while Django reads INSTALLED_APPS ([#27](https://github.com/karakosystems/goatnotify/issues/27)) ([b40a369](https://github.com/karakosystems/goatnotify/commit/b40a36986401d2ef7b0dbbf1ffd42d2ef1d6e3cc))
+
 ## [0.3.2](https://github.com/karakosystems/goatnotify/compare/v0.3.1...v0.3.2) (2026-12-16)
 
 
