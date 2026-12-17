@@ -14,7 +14,7 @@ TEMPLATES = {
 }
 
 
-def configure() -> None:
+def configure(*extra_apps: str) -> None:
     if settings.configured:
         return
     # A file database, because sync_to_async threads would each see their own :memory: one.
@@ -25,6 +25,7 @@ def configure() -> None:
             "django_tasks_db",
             "goatnotify.django",
             "goatnotify_testapp",
+            *extra_apps,
         ],
         DATABASES={
             "default": {
